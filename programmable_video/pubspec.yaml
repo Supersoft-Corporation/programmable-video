@@ -34,6 +34,6 @@ flutter:
         package: twilio.flutter.twilio_programmable_video
         pluginClass: TwilioProgrammableVideoPlugin
       ios:
-        pluginClass: TwilioProgrammableVideoPlugin
+        pluginClass: SwiftTwilioProgrammableVideoPlugin
       web:
         default_package: twilio_programmable_video_web

@@ -11,8 +11,7 @@ Pod::Spec.new do |s|
   s.license          = { :type => 'MIT', :file => '../LICENSE' }
   s.author           = 'Twilio Flutter'
   s.source           = { :http => 'https://gitlab.com/twilio-flutter/programmable-video/-/tree/master/programmable_video' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'twilio_programmable_video/Sources/twilio_programmable_video/**/*.swift'
   s.static_framework = true
 
   s.dependency 'Flutter'
